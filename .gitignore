@@ -1,0 +1,44 @@
+# Secrets/local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+ENV/
+
+# Models and local indexes
+artifacts/
+models/
+*.joblib
+*.pkl
+*.faiss
+*.index
+
+# Local DB and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Editors/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build/test outputs
+htmlcov/
+.coverage
+dist/
+build/
